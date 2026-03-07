@@ -1,0 +1,20 @@
+<html>
+    <head>
+        <title>Livro Jogo</title>
+    </head>
+    <body>
+        <h1>Noite do Horror</h1>
+        <p>Você acorda em uma cabana fria e desconhecida. A madeira do chão range enquanto você se levanta devagar. Você nao faz ideia de como chegou ate lá.</p>
+        <img src="img0.jpg"
+        width="400"
+        height="400">
+        <p>A unica luz do ambiente é a liz da lua que entra pela janela quebrada. Dentro da cabana você vê uma lanterna, uma porta velha de madeira e uma escada que leva até o porão escuro. </p>
+        <p>De repente, você escuta um carro se aprocimando da cabana. Seu coração dispara, acelerando cada vez mais. </p>
+        <h3>Você decide:</h3>
+        <ul>
+        <li><a href="lanterna.html"> Pegar a lanterna</a></li>
+        <li><a href="porta.html">Abrir a porta</a></li>
+        <li><a href="porao.html">Descer o porão</a></li>
+        </ul>
+    </body>
+</html>
